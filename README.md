@@ -1,9 +1,13 @@
-# FakeItUtillMakeIt.github.io
-JinLi's Blogs
+# fakeitutillmakeit.github.io
 
-2022/02/17
-1.更新时间显示小部件
-2.更新ONNX模型部署
+JinLi 的个人主页（纯静态，无构建依赖）。
 
-2022/05/18
-1.更换头像
+## 结构
+
+- `index.html` / `style.css` / `script.js` —— 当前主页（2026 重写）
+- `img/avatar.png` —— 头像（来自 GitHub）
+- `2022/` —— 旧版 Hexo + yilia 博客完整归档，访问 <https://fakeitutillmakeit.github.io/2022/>
+
+## 更新方式
+
+直接编辑 `index.html` 与 `style.css`，推送到 `master` 分支后 GitHub Pages 自动生效。
